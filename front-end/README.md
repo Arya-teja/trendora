@@ -55,16 +55,16 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 ### Form
 
-- React Hook Form []
-- Zod []
+- React Hook Form [x]
+- Zod [x]
 
 ### Authentication
 
-- Next-Auth []
+- Better-Auth [x]
 
 ### Database & ORM
 
-- Prisma []
+- Prisma [x]
 - (MySQL / PostgreSQL / MongoDB)
 
 ### File Upload
