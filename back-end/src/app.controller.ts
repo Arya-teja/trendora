@@ -31,7 +31,7 @@ export class AppController {
   @Get('users/:id')
   async getUserById(@Param('id') id: string) {
     return this.prisma.user.findUnique({
-      where: { id: Number(id) },
+      where: { id },
     });
   }
 
@@ -47,7 +47,7 @@ export class AppController {
   @Delete('users/:id')
   async deleteUser(@Param('id') id: string) {
     return this.prisma.user.delete({
-      where: { id: Number(id) },
+      where: { id },
     });
   }
 }
