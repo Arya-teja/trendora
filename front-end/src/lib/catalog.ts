@@ -1,9 +1,9 @@
-import jacket from "@/assets/catalog/jacket.jpg";
-import shoes from "@/assets/catalog/shoes.jpg";
-import shirt from "@/assets/catalog/shirt.jpg";
-import jeans from "@/assets/catalog/ripped-jeans.jpg";
-import accessories from "@/assets/catalog/accessories.jpg";
-import bag from "@/assets/catalog/bag.jpg";
+import jacket from "jacket.jpg";
+import shoes from "shoes.jpg";
+import shirt from "shirt.jpg";
+import jeans from "ripped-jeans.jpg";
+import accessories from "accessories.jpg";
+import bag from "bag.jpg";
 import { StaticImageData } from "next/image";
 
 export type Catalog = {
