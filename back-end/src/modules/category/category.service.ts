@@ -31,7 +31,7 @@ export class CategoryService {
   //Get all category
   async findAll() {
     return this.prisma.category.findMany({
-      orderBy: { createdAt: 'desc' },
+      orderBy: { createdAt: 'asc' },
     });
   }
 

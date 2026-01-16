@@ -1,18 +1,12 @@
 import Image from "next/image";
-import { Catalog } from "@/lib/catalog";
+import { CategoryListItem } from "@/types/category";
 
-type CatalogProps = {
-  product: Catalog;
-  centerOnMD?: boolean;
-};
-
-export const CatalogCard = ({ product, centerOnMD }: CatalogProps) => {
+export const CatalogCard = ({ product }: { product: CategoryListItem }) => {
   return (
     <div
       className={[
         "relative group aspect-[4/5] rounded-3xl cursor-pointer",
         "transition-all duration-300 hover:scale-105",
-        centerOnMD ? "md:justify-self-center" : "",
       ].join(" ")}
     >
       <Image
