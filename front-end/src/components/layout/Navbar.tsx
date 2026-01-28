@@ -35,7 +35,7 @@ import { useState } from "react";
 
 const navigationItems = [
   { name: "Home", href: "/" },
-  { name: "Products", href: "/products" },
+  { name: "Product", href: "/product" },
   { name: "Orders", href: "/orders" },
   { name: "About Us", href: "/about" },
 ];
@@ -176,10 +176,12 @@ export const Navbar = () => {
           </Link>
         </div>
       </div>
-      <SearchCommand
-        open={searchCommandIsOpen}
-        onOpenChange={setSearchCommandIsOpen}
-      />
+      {searchCommandIsOpen && (
+        <SearchCommand
+          open={searchCommandIsOpen}
+          onOpenChange={setSearchCommandIsOpen}
+        />
+      )}
     </nav>
   );
 };

@@ -27,5 +27,6 @@ export async function getCategories(): Promise<CategoryListItem[]> {
     id: item.id,
     name: item.name,
     image: item.image,
+    slug: item.slug,
   }));
 }

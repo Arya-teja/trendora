@@ -1,4 +1,3 @@
-
 import { getCategories } from "@/lib/api/categories";
 import { CatalogCard } from "@/components/catalog/CatalogCard";
 
@@ -14,8 +13,8 @@ export const CatalogGrid = async () => {
       </div>
       {/* catalog grid */}
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 px-20 my-8 ">
-        {categories.map((product) => (
-          <CatalogCard key={product.id} product={product} />
+        {categories.map((category) => (
+          <CatalogCard key={category.id} category={category} />
         ))}
       </div>
     </div>
