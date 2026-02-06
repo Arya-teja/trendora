@@ -25,7 +25,7 @@ export const ProductCard = ({ product, href }: ProductCardProps) => {
         <div className="flex gap-x-1 mt-4 px-4">
           {product.colors.map((color) => (
             <Link
-            href={"#"}
+              href={"#"}
               key={color.name}
               className="w-6 h-6 rounded-full"
               style={{ backgroundColor: color.hex }}
