@@ -9,9 +9,12 @@ type ProductCardProps = {
 
 export const ProductCard = ({ product, href }: ProductCardProps) => {
   return (
-    <div className="flex flex-col bg-white shadow-lg hover:shadow-xl transition-shadow duration-300">
+    <div className="flex flex-col bg-white shadow-lg rounded-2xl hover:shadow-xl transition-shadow duration-300">
       {/* Image Section */}
-      <Link href={href || "#"} className="relative aspect-5/6  overflow-hidden">
+      <Link
+        href={href || "#"}
+        className="relative aspect-5/4 rounded-t-2xl   overflow-hidden"
+      >
         <Image
           src={product.image}
           alt={product.name}

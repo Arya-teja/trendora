@@ -113,7 +113,7 @@ const SearchCommand = ({ open, onOpenChange }: SearchCommandProps) => {
 export const Navbar = () => {
   const [searchCommandIsOpen, setSearchCommandIsOpen] = useState(false);
   return (
-    <nav className="flex justify-between mx-auto h-16 py-4 px-8 bg-secondary text-black sticky top-0 z-50">
+    <nav className="flex justify-between mx-auto h-16 py-4 px-28 bg-secondary text-black sticky top-0 z-50">
       {/* left row */}
       <div className="gap-4 items-center flex flex-row">
         <Link href="/">

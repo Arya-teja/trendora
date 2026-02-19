@@ -8,7 +8,7 @@ type ProductPageProps = {
 
 const ProductPage = async ({ selectedCategory }: ProductPageProps) => {
   return (
-    <div>
+    <div className="px-32">
       <CategorySection activeCategory={selectedCategory} />
       {selectedCategory && (
         <CategoryHighlight categorySlug={selectedCategory} />

@@ -48,7 +48,7 @@ export function CategoryHighlight({ categorySlug }: CategoryHighlightProps) {
     const category = CATEGORY_BANNER[categorySlug];
     if (!category) return null;
     return (
-         <section className=" w-auto rounded-3xl overflow-hidden mx-14">
+         <section className=" w-auto rounded-3xl overflow-hidden ">
       <div className="relative h-[280px] w-full">
         <img
           src={category.imageURL}

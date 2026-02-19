@@ -1,13 +1,12 @@
 import { ProductColor } from "./product.color";
+import { ProductSize } from "./product.size";
 
 export type ProductDetail = {
   id: number;
   name: string;
   slug: string;
   description: string;
-  size: {
-    ukuran: string;
-  }[];
+  size: ProductSize[];
   images: {
     src: string;
     alt: string;

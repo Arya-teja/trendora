@@ -30,17 +30,17 @@ export function ProductQuantitySelector({
   };
 
   return (
-    <div className="flex flex-row bg-secondary gap-4 items-center py-3 px-6 rounded-md">
+    <div className="flex flex-row bg-secondary gap-4 items-center py-2 px-4 rounded-2xl">
       <button
         onClick={handleDecrease}
-        className=" text-sm px-3  "
+        className=" text-sm px-2  "
       >
         -
       </button>
       <span>{quantity}</span>
       <button
         onClick={handleIncrease}
-        className=" text-sm px-3 "
+        className=" text-sm px-2  "
       >
         +
       </button>

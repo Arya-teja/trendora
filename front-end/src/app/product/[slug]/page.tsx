@@ -1,6 +1,8 @@
 import { getProductBySlug } from "@/lib/api/products-api";
+import { getRelatedProducts } from "@/lib/api/products-api";
 import { notFound } from "next/navigation";
 import { ProductDetailView } from "@/features/product/components/ProductDetail";
+import { RelatedProduct } from "@/features/product/components/RelatedProduct";
 
 type ProductDetailPageProps = {
   params: Promise<{
@@ -15,9 +17,17 @@ export default async function ProductDetailPage({
   const { slug } = await params;
   // Ambil data produk berdasarkan slug
   const product = await getProductBySlug(slug);
-  // Jika produk tidak ditemukan, tampilkan halaman 404
+
   if (!product) {
     notFound();
   }
-  return <ProductDetailView product={product} />;
+
+  const relatedProducts = await getRelatedProducts(product.id)
+
+  return (
+    <div className="px-32">
+      <ProductDetailView product={product} />
+      <RelatedProduct related={relatedProducts} />
+    </div>
+  );
 }
