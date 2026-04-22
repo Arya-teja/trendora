@@ -1,20 +1,34 @@
 import { CategorySection } from "../components/CategorySection";
 import { CategoryHighlight } from "../components/CategoryHighlight";
 import { ProductGrid } from "../components/ProductGrid";
+import { ProductCatalogQuery } from "@/types/product-query";
+import ProductCatalogPagination from "../components/ProductCatalogPagination";
 
 type ProductPageProps = {
-  selectedCategory?: string; //diambil dari app router untuk menandai kategori yang aktif
+  query: ProductCatalogQuery; //diambil dari app router untuk menandai kategori yang aktif
 };
 
-const ProductPage = async ({ selectedCategory }: ProductPageProps) => {
+const ProductPage = ({ query }: ProductPageProps) => {
   return (
     <div className="px-32">
-      <CategorySection activeCategory={selectedCategory} />
-      {selectedCategory && (
-        <CategoryHighlight categorySlug={selectedCategory} />
-      )}
+      {/* Debug sederhana agar kamu lihat parser + flow URL sudah benar */}
+      <pre className="mb-6 rounded-lg bg-gray-100 p-4 text-sm">
+        {JSON.stringify(query, null, 2)}
+      </pre>
+      <CategorySection activeCategory={query.category} />
+      {query.category && <CategoryHighlight categorySlug={query.category} />}
 
-      <ProductGrid selectedCategory={selectedCategory} />
+      <ProductGrid selectedCategory={query.category} />
+
+      {/* Pagination */}
+      <ProductCatalogPagination query={query} totalPages={10} />
+
+      {/* footer */}
+      <div className="mt-10 flex flex-col items-center justify-center gap-4 rounded-lg bg-gray-100 p-6 text-center">
+        <p className="text-sm text-gray-600">
+          &copy; 2024 Trendora. All rights reserved.
+        </p>
+      </div>
     </div>
   );
 };

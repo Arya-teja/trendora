@@ -17,7 +17,7 @@ export function RelatedProduct({ related }: RelatedProductProps) {
       <div className="flex items-center justify-between mb-8">
         <h2 className="text-2xl font-bold ">Produk Serupa</h2>
         <Link
-          href="/products"
+          href="/product"
           className=" flex items-center gap-1 font-mono  hover:underline text-sm text-primary"
         >
           Semua Produk

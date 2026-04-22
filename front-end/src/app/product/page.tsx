@@ -1,14 +1,16 @@
 import ProductPage from "@/features/product/pages/ProductPage";
+import { parseProductCatalogQuery } from "@/lib/catalog/parse-product-query";
 
 type PageProps = {
-  searchParams: Promise<{
-    category?: string;
-  }>;
+  searchParams: Promise<Record<string, string | string[] | undefined>>;
 };
 
-export default async function Page(props: PageProps) {
-  const searchParams = await props.searchParams;
-  const categoryFromUrl = searchParams.category;
+export default async function Page({ searchParams }: PageProps) {
+  const resolvedSearchParams = await searchParams;
+  const query = parseProductCatalogQuery(resolvedSearchParams);
 
-  return <ProductPage selectedCategory={categoryFromUrl} />;
+  // console.log("RAW searchParams:", resolvedSearchParams);
+  // console.log("PARSED query:", query);
+
+  return <ProductPage query={query} />;
 }
