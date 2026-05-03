@@ -2,7 +2,6 @@ import type {
   ProductSortOption,
   ProductCatalogQuery,
 } from "@/types/product-query";
-import { get } from "http";
 
 // Nilai Sort yang valid
 const ALLOWED_SORT_OPTIONS: ProductSortOption[] = [

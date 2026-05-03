@@ -1,15 +1,15 @@
-import { getProducts } from "@/lib/api/products-api";
 import { ProductCard } from "@/features/product/components/ProductCard";
 
+import { ProductListItem } from "@/types/product";
 
 type ProductGridProps = {
-  selectedCategory?: string;
+  products: ProductListItem[];
 };
 
-export async function ProductGrid({ selectedCategory }: ProductGridProps) {
-  const products = await getProducts(selectedCategory);
+export function ProductGrid({ products }: ProductGridProps) {
   return (
-    <div className="my-12 ">   
+    <div className="my-12 ">
+     
       <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-8">
         {products.map((product) => (
           <ProductCard

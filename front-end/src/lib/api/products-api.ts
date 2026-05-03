@@ -1,5 +1,7 @@
 import { ProductListItem, ProductDetail } from "@/types/product";
 import { formatPrice } from "../utils";
+import { paginateItems } from "../catalog/paginate-items";
+import { ProductCatalogQuery } from "@/types/product-query";
 
 type RawProductSeed = {
   id: number;
@@ -160,6 +162,182 @@ const PRODUCT_SEED: RawProductSeed[] = [
       { name: "Blue", hex: "#0000ff" },
     ],
   },
+  {
+    id: 7,
+    name: "Basic White Shirt",
+    slug: "basic-white-shirt",
+    description: "Kaos putih basic",
+    price: 199000,
+    size: [{ ukuran: "S" }, { ukuran: "M" }, { ukuran: "L" }, { ukuran: "XL" }],
+    category: {
+      slug: "shirt",
+      name: "Shirt",
+    },
+    images: [
+      { url: "/catalog/shirt.jpg" },
+      { url: "/catalog/shoes.jpg" },
+      { url: "/catalog/jacket.jpg" },
+    ],
+    colors: [
+      { name: "White", hex: "#fff" },
+      { name: "Black", hex: "#000" },
+      { name: "Blue", hex: "#0000ff" },
+    ],
+  },
+  {
+    id: 8,
+    name: "Basic White Shirt",
+    slug: "basic-white-shirt",
+    description: "Kaos putih basic",
+    price: 199000,
+    size: [{ ukuran: "S" }, { ukuran: "M" }, { ukuran: "L" }, { ukuran: "XL" }],
+    category: {
+      slug: "shirt",
+      name: "Shirt",
+    },
+    images: [
+      { url: "/catalog/shirt.jpg" },
+      { url: "/catalog/shoes.jpg" },
+      { url: "/catalog/jacket.jpg" },
+    ],
+    colors: [
+      { name: "White", hex: "#fff" },
+      { name: "Black", hex: "#000" },
+      { name: "Blue", hex: "#0000ff" },
+    ],
+  },
+  {
+    id: 9,
+    name: "Basic White Shirt",
+    slug: "basic-white-shirt",
+    description: "Kaos putih basic",
+    price: 199000,
+    size: [{ ukuran: "S" }, { ukuran: "M" }, { ukuran: "L" }, { ukuran: "XL" }],
+    category: {
+      slug: "shirt",
+      name: "Shirt",
+    },
+    images: [
+      { url: "/catalog/shirt.jpg" },
+      { url: "/catalog/shoes.jpg" },
+      { url: "/catalog/jacket.jpg" },
+    ],
+    colors: [
+      { name: "White", hex: "#fff" },
+      { name: "Black", hex: "#000" },
+      { name: "Blue", hex: "#0000ff" },
+    ],
+  },
+  {
+    id: 10,
+    name: "Basic White Shirt",
+    slug: "basic-white-shirt",
+    description: "Kaos putih basic",
+    price: 199000,
+    size: [{ ukuran: "S" }, { ukuran: "M" }, { ukuran: "L" }, { ukuran: "XL" }],
+    category: {
+      slug: "shirt",
+      name: "Shirt",
+    },
+    images: [
+      { url: "/catalog/shirt.jpg" },
+      { url: "/catalog/shoes.jpg" },
+      { url: "/catalog/jacket.jpg" },
+    ],
+    colors: [
+      { name: "White", hex: "#fff" },
+      { name: "Black", hex: "#000" },
+      { name: "Blue", hex: "#0000ff" },
+    ],
+  },
+  {
+    id: 11,
+    name: "Basic White Shirt",
+    slug: "basic-white-shirt",
+    description: "Kaos putih basic",
+    price: 199000,
+    size: [{ ukuran: "S" }, { ukuran: "M" }, { ukuran: "L" }, { ukuran: "XL" }],
+    category: {
+      slug: "shirt",
+      name: "Shirt",
+    },
+    images: [
+      { url: "/catalog/shirt.jpg" },
+      { url: "/catalog/shoes.jpg" },
+      { url: "/catalog/jacket.jpg" },
+    ],
+    colors: [
+      { name: "White", hex: "#fff" },
+      { name: "Black", hex: "#000" },
+      { name: "Blue", hex: "#0000ff" },
+    ],
+  },
+  {
+    id: 12,
+    name: "Basic White Shirt",
+    slug: "basic-white-shirt",
+    description: "Kaos putih basic",
+    price: 199000,
+    size: [{ ukuran: "S" }, { ukuran: "M" }, { ukuran: "L" }, { ukuran: "XL" }],
+    category: {
+      slug: "shirt",
+      name: "Shirt",
+    },
+    images: [
+      { url: "/catalog/shirt.jpg" },
+      { url: "/catalog/shoes.jpg" },
+      { url: "/catalog/jacket.jpg" },
+    ],
+    colors: [
+      { name: "White", hex: "#fff" },
+      { name: "Black", hex: "#000" },
+      { name: "Blue", hex: "#0000ff" },
+    ],
+  },
+  {
+    id: 13,
+    name: "Basic White Shirt",
+    slug: "basic-white-shirt",
+    description: "Kaos putih basic",
+    price: 199000,
+    size: [{ ukuran: "S" }, { ukuran: "M" }, { ukuran: "L" }, { ukuran: "XL" }],
+    category: {
+      slug: "shirt",
+      name: "Shirt",
+    },
+    images: [
+      { url: "/catalog/shirt.jpg" },
+      { url: "/catalog/shoes.jpg" },
+      { url: "/catalog/jacket.jpg" },
+    ],
+    colors: [
+      { name: "White", hex: "#fff" },
+      { name: "Black", hex: "#000" },
+      { name: "Blue", hex: "#0000ff" },
+    ],
+  },
+  {
+    id: 14,
+    name: "Basic White Shirt",
+    slug: "basic-white-shirt",
+    description: "Kaos putih basic",
+    price: 199000,
+    size: [{ ukuran: "S" }, { ukuran: "M" }, { ukuran: "L" }, { ukuran: "XL" }],
+    category: {
+      slug: "shirt",
+      name: "Shirt",
+    },
+    images: [
+      { url: "/catalog/shirt.jpg" },
+      { url: "/catalog/shoes.jpg" },
+      { url: "/catalog/jacket.jpg" },
+    ],
+    colors: [
+      { name: "White", hex: "#fff" },
+      { name: "Black", hex: "#000" },
+      { name: "Blue", hex: "#0000ff" },
+    ],
+  },
 ];
 
 function mapToProductListItem(raw: RawProductSeed): ProductListItem {
@@ -194,14 +372,36 @@ function mapToProductDetail(raw: RawProductSeed): ProductDetail {
   };
 }
 
-export async function getProducts(
-  categorySlug?: string,
-): Promise<ProductListItem[]> {
+export async function getProducts(query: ProductCatalogQuery) {
+  const products = PRODUCT_SEED;
+
   //kalau tidak ada categorySlug, kembalikan semua produk dari seed data
-  const rawProduct = categorySlug
-    ? PRODUCT_SEED.filter((product) => product.category.slug === categorySlug)
-    : PRODUCT_SEED;
-  return rawProduct.map(mapToProductListItem);
+  const filteredProducts = query.category
+    ? products.filter((product) => product.category.slug === query.category) //kalau ada categorySlug, filter produk berdasarkan category slug
+    : products; // kalau tidak ada categorySlug, kembalikan semua produk dari seed data
+
+  const totalItems = filteredProducts.length;
+  const totalPages = Math.ceil(totalItems / query.limit);
+
+  const paginatedProducts = paginateItems(
+    filteredProducts,
+    query.page,
+    query.limit,
+  );
+  console.log("TOTAL RAW:", products.length);
+  console.log("TOTAL FILTERED:", filteredProducts.length);
+  console.log("PAGINATED:", paginatedProducts.length);
+  return {
+    // Map data mentah ke kontrak UI
+    items: paginatedProducts.map(mapToProductListItem),
+    // Sertakan metadata untuk kebutuhan pagination di UI
+    meta: {
+      page: query.page,
+      limit: query.limit,
+      totalItems,
+      totalPages,
+    },
+  };
 }
 
 export async function getProductBySlug(
@@ -213,6 +413,7 @@ export async function getProductBySlug(
   if (!rawProduct) {
     return null;
   }
+
   // Map data mentah ke kontrak UI
   return mapToProductDetail(rawProduct);
 }
@@ -235,6 +436,5 @@ export async function getRelatedProducts(
 
   const limitedRelatedProducts = relatedProducts.slice(0, 3);
 
-  return limitedRelatedProducts.map(mapToProductListItem);  
-
+  return limitedRelatedProducts.map(mapToProductListItem);
 }
